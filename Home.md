@@ -6,4 +6,4 @@ Den här skolan ska vara en helt vanlig grundskola med elever som börjar försk
 
 ## Personas:
 #### Persona 1:
-Petter är en man vid 40 års åldern. Han är en it-konsult och det betyder då att han har en hel del erfarenhet inom IT.  
+Petter är en man vid 40 års åldern. Han är en it-konsult och det betyder då att han har en hel del erfarenhet inom IT. Han har också en son som då har ADHD och inte  
