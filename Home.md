@@ -5,5 +5,5 @@ Skolan som jag jag har tänkt att skapa är en skola som fokuserar på dem som i
 Den här skolan ska vara en helt vanlig grundskola med elever som börjar förskolan sedan år 1-9. Och barnen ska börja förskolan när dem är 6 år gamla och sedan forsätter man bara varje år med att gå upp ett steg som den nuvarande skolan här i Sverige ingen skillnad alls. Men jag tycker att äldre personer ifall dem behöver också ska få en chans i utbildning som dem har missat så jag kommer se till att det finns som ett stöd för dem också. 
 
 ## Personas:
-### persona 1:
+#### Persona 1:
 Petter är en man vid 40 års åldern. Han är en it-konsult och det betyder då att han har en hel del erfarenhet inom IT.  
