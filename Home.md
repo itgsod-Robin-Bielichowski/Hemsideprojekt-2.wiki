@@ -6,4 +6,6 @@ Den här skolan ska vara en helt vanlig grundskola med elever som börjar försk
 
 ## Personas:
 #### Persona 1:
-Petter är en man vid 40 års åldern. Han är en it-konsult och det betyder då att han har en hel del erfarenhet inom IT. Han har också en son som då har ADHD och inte  
+Petter är en man vid 40 års åldern. Han är en it-konsult och det betyder då att han har en hel del erfarenhet inom IT. Han har också en son som då har ADHD och har det relativt svårt att koncentrera sig. Han tillåts inte att gå på en vanlig skola tack vare sin ADHD.
+#### Persona 2:
+Clark är en 16 årig grabb som då vill börja gymnasiet men det värkar inte vara så enkelt som han hade föreställt sig eftersom att han då hade skolkat för mycket på den skolan som han då gick i tidigare så kom han inte in i ett gymnasium tack vare alla missade studier. Han ville såklart komma in i ett gymnasium så. Som tur kunde han ta igen alla kurser han hade missat under ett år. Och det kunde han med special hjälp ifrån the school of the unworthy.   
